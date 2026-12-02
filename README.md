@@ -27,9 +27,9 @@ flowchart TD
 ```
 
 O workflow no VectraInfra busca uma revisão do Core, testa o backend, compila o frontend e publica as duas imagens no GHCR com a mesma tag. O deploy recupera essa tag, assume uma role via OIDC e aciona o script na EC2 pelo SSM. A própria instância baixa as imagens, atualiza os containers e verifica a resposta da aplicação.
-
- ![Build e publicação no GitHub Actions](assets/images/github-actions-build.png) 
- ![Resultado do deploy via SSM no GitHub Actions](assets/images/github-actions-deploy.png) 
+|---|
+| ![Build e publicação no GitHub Actions](assets/images/github-actions-build.png) |
+| ![Resultado do deploy via SSM no GitHub Actions](assets/images/github-actions-deploy.png) | 
 
 ## Decisões de infraestrutura
 
