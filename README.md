@@ -6,7 +6,7 @@ Estou construindo o VectraCore para uso próprio, como um portal de acesso às m
 
 A página consulta a API e mostra o estado da conexão. O Nginx entrega a interface e encaminha as chamadas da API ao FastAPI. Validei a página e a API na EC2 e abri a aplicação no navegador pelo túnel do Session Manager.
 
-<!-- ![VectraCore no navegador com a API online](assets/images/vectracore-navegador.png) -->
+ ![VectraCore no navegador com a API online](assets/images/vectracore-navegador.png) 
 
 ## Marcos do projeto
 
@@ -28,8 +28,8 @@ flowchart TD
 
 O workflow no VectraInfra busca uma revisão do Core, testa o backend, compila o frontend e publica as duas imagens no GHCR com a mesma tag. O deploy recupera essa tag, assume uma role via OIDC e aciona o script na EC2 pelo SSM. A própria instância baixa as imagens, atualiza os containers e verifica a resposta da aplicação.
 
-<!-- ![Build e publicação no GitHub Actions](assets/images/github-actions-build.png) -->
-<!-- ![Resultado do deploy via SSM no GitHub Actions](assets/images/github-actions-deploy.png) -->
+ ![Build e publicação no GitHub Actions](assets/images/github-actions-build.png) 
+ ![Resultado do deploy via SSM no GitHub Actions](assets/images/github-actions-deploy.png) 
 
 ## Decisões de infraestrutura
 
